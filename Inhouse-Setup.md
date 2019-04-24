@@ -1,6 +1,6 @@
 **Add Steam account credentials.** The bot will use these credentials to log in to Dota and host lobbies.
 
-_Steam profile ID: 76561197960287930, account name: GabeN, display name: GabeN, password: 123passwordtest_
+_Steam profile ID: 76561197960287930, account name: GabeN, display name: Rabscuttle, password: 123passwordtest_
 
 > Owner: !bot-add 76561197960287930 GabeN Rabscuttle 123passwordtest
 >
