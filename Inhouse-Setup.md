@@ -1,5 +1,7 @@
 **Add Steam account credentials.** The bot will use these credentials to log in to Dota and host lobbies.
 
+_Steam profile ID: 76561197960287930, account name: GabeN, display name: GabeN, password: 123passwordtest_
+
 > Owner: !bot-add 76561197960287930 GabeN Rabscuttle 123passwordtest
 >
 >   Bot: Bot 76561197960287930 connected.
@@ -25,6 +27,8 @@ _The following commands must be sent from a Discord server and not a direct mess
 >   Bot: Inhouse league created.
 
 **Associate in-game league tickets with an inhouse.** Associating a ticket with an inhouse league adds the ticket to the pool of tickets available for the league to use.
+
+_Dota league ID:  1111 Dota league name: MyLeagueTicket_
 
 > Owner: !ticket-add 1111 MyLeagueTicket
 >
